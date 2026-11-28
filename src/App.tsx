@@ -50,6 +50,7 @@ import { TransactionModal } from './components/TransactionModal';
 import { CategoryManagementModal } from './components/CategoryManagementModal';
 import { ConfirmationModal } from './components/ConfirmationModal';
 import { TopBar, SettingsSection } from './components/TopBar';
+import { Analytics } from '@vercel/analytics/react';
 import { dataService } from './services/dataService';
 import { supabase, isSupabaseConfigured } from './lib/supabase';
 import { DataRecord, BudgetCategory, Budget, Expense, Client, Account, JournalEntry } from './types';
@@ -964,6 +965,7 @@ export default function App() {
           Developed by <span className="text-brand-600">Island Web Consultants</span>
         </p>
       </footer>
+      <Analytics />
     </div>
   );
 }
